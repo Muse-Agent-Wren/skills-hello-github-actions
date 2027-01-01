@@ -7,6 +7,12 @@ on:
 permissions:
   pull-requests: write
 
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+
+
+
 
 
 
